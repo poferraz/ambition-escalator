@@ -23,4 +23,4 @@ Do NOT load: `concepts/`, `plans/`, or other `sources/` cards unless cross-refer
 - `_index.md` -> `sources/`
 
 ## Check
-Run `python3 -I _tools/links.py` and `python3 -I _tools/quotes.py --show-cuts` from the root; both must exit 0.
+Run `python3 -I _tools/links.py` and `python3 -I _tools/release_check.py --strict-public` from the root (both must exit 0). When local raw files are present in `raw/` (see [raw/README.md](raw/README.md)), also run `python3 -I _tools/quotes.py --show-cuts`.

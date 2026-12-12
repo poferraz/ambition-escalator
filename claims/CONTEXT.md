@@ -21,4 +21,4 @@ Do NOT load: `references/` playbooks or `plans/` while verifying claims.
 - `_index.md` -> `claims/`
 
 ## Check
-Run `python3 -I _tools/quotes.py --show-cuts` and `python3 -I _tools/links.py` from the root; confirm every factual claim in `plans/` and `references/` matches its status here.
+Run `python3 -I _tools/links.py` and `python3 -I _tools/release_check.py --strict-public` from the root (and `python3 -I _tools/quotes.py --show-cuts` when local raw sources exist); confirm every factual claim in `plans/` and `references/` matches its status here.

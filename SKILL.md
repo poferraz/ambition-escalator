@@ -6,7 +6,7 @@ license: MIT
 
 # Ambition Escalator
 
-Turn a baseline task into a higher-leverage, verifiable brief using Felix Rieseberg's three creative ambition levers (**Altitude**, **Depth**, **Range** — skipping **Speed**, which is simply doing the same task faster). Every run ends at a **human check gate** with an upgraded brief and an **outside-judge check** before any execution starts.
+Turn a baseline task into a higher-leverage, verifiable brief using Felix Rieseberg's three ambition levers (**Altitude**, **Depth**, **Range** — skipping **Speed**, which is simply doing the same task faster). Every run ends at a **human check gate** with an upgraded brief and an **outside-judge check** before any execution starts.
 
 ## 0. Pre-flight: Check Computer & Data Access
 

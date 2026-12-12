@@ -22,4 +22,4 @@ Do NOT load: `references/` playbooks or unrelated concepts unless linking under 
 - `_index.md` -> `concepts/`
 
 ## Check
-Run `python3 -I _tools/quotes.py --show-cuts` and `python3 -I _tools/links.py` from the root; a reviewer also checks three notes to verify paraphrases stay faithful to the speaker.
+Run `python3 -I _tools/links.py` and `python3 -I _tools/release_check.py --strict-public` from the root; when local raw files are present in `../sources/raw/` (see [../sources/raw/README.md](../sources/raw/README.md)), also run `python3 -I _tools/quotes.py --show-cuts`. A reviewer also checks three notes to verify paraphrases stay faithful to the speaker.

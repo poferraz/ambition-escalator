@@ -32,12 +32,16 @@ Excerpted from [examples/01-weekly-metrics-update.md](examples/01-weekly-metrics
 npx skills add poferraz/ambition-escalator
 ```
 
-### Direct Clone (Antigravity, Codex, Claude Code, Gemini CLI)
+### Direct Clone (Antigravity, Codex, Gemini CLI, Claude Code)
 
 Clone into your global skills directory so any compatible agent can discover `SKILL.md`:
 
 ```bash
+# Antigravity, Codex, and Gemini CLI
 git clone https://github.com/poferraz/ambition-escalator.git ~/.agents/skills/ambition-escalator
+
+# Claude Code (native global skills folder)
+git clone https://github.com/poferraz/ambition-escalator.git ~/.claude/skills/ambition-escalator
 ```
 
 To use the repository directly as a standalone workspace, open it with your agent — `AGENTS.md`, `CLAUDE.md` (`@AGENTS.md`), and `GEMINI.md` (`@./AGENTS.md`) route automatically.
@@ -62,11 +66,11 @@ Estimated via `bytes // 4` in [`_tools/release_check.py`](_tools/release_check.p
 
 | Loaded Files | Estimated Tokens |
 |---|---|
-| `SKILL.md` (router only) | 941 |
-| `SKILL.md` + `references/altitude.md` | 1,534 |
-| `SKILL.md` + `references/depth.md` | 1,575 |
-| `SKILL.md` + `references/range.md` | 1,555 |
-| `SKILL.md` + `references/brief-template.md` | 1,373 |
+| `SKILL.md` (router only) | 939 |
+| `SKILL.md` + `references/altitude.md` | 1,532 |
+| `SKILL.md` + `references/depth.md` | 1,573 |
+| `SKILL.md` + `references/range.md` | 1,553 |
+| `SKILL.md` + `references/brief-template.md` | 1,371 |
 | `plans/ambition-escalator-skill.md` + all 7 concepts | 5,975 |
 
 ---

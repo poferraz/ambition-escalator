@@ -25,7 +25,7 @@ Operational skill and quote-verified ICM Knowledge Bundle for turning mundane mo
 | browsing or tracing concepts | [concepts/_index.md](concepts/_index.md) | follow links; never read `sources/raw/` for tasks |
 | verifying an external claim or example | [claims/_index.md](claims/_index.md) | check status before citing as fact |
 | inspecting how the skill was built from concepts | [plans/_index.md](plans/_index.md) | read the mapped concepts only |
-| checking bundle integrity | `_tools/quotes.py` & `_tools/links.py` | run `python3 -I _tools/quotes.py --show-cuts` and `python3 -I _tools/links.py` |
+| checking bundle integrity | `_tools/release_check.py` & `_tools/links.py` | run `python3 -I _tools/release_check.py --strict-public`; run `python3 -I _tools/quotes.py --show-cuts` only after placing local raw sources per [sources/raw/README.md](sources/raw/README.md) |
 
 ## Invariant notes
 
