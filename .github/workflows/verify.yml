@@ -1,0 +1,27 @@
+name: Verify Skill & ICM Bundle
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check internal links and contract inputs
+        run: python3 -I _tools/links.py
+
+      - name: Check public release hygiene, token budgets, and SVG contrast
+        run: python3 -I _tools/release_check.py --strict-public
+
+      - name: Verify generated indexes are up to date
+        run: |
+          python3 -I _tools/index.py sources concepts claims plans
+          git diff --exit-code

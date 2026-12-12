@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title-dark desc-dark">
+  <title id="title-dark">Ambition Escalator — Swiss Red-Pen Proof Sheet (Dark)</title>
+  <desc id="desc-dark">Turn routine prompts into field-leading, externally verified execution briefs with Altitude, Depth, Range, and an Outside Judge.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="8" fill="#101216" stroke="#2D333B" stroke-width="1"/>
+
+  <!-- Header Strip -->
+  <line x1="1" y1="48" x2="1199" y2="48" stroke="#2D333B" stroke-width="1"/>
+  <text x="36" y="29" class="mono" font-size="12" font-weight="600" letter-spacing="1.5" fill="#9CA3AF">PROOF SHEET // REV 1.0</text>
+  <text x="892" y="29" text-anchor="end" class="mono" font-size="12" font-weight="600" letter-spacing="1.2" fill="#9CA3AF">ALTITUDE · DEPTH · RANGE</text>
+  <rect x="916" y="12" width="248" height="24" rx="3" fill="none" stroke="#F87171" stroke-width="1.25"/>
+  <text x="1040" y="28" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" letter-spacing="1" fill="#F87171">SELF-JUDGING: OFF</text>
+
+  <!-- Center Vertical Divider -->
+  <line x1="576" y1="48" x2="576" y2="359" stroke="#2D333B" stroke-width="1"/>
+
+  <!-- Left Column: Identity & Struck Baseline -->
+  <text x="36" y="82" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#F87171">AGENT SKILL + ICM KNOWLEDGE BUNDLE</text>
+  <text x="36" y="132" class="sans" font-size="44" font-weight="800" letter-spacing="-1" fill="#F3F4F6">Ambition</text>
+  <text x="36" y="180" class="sans" font-size="44" font-weight="800" letter-spacing="-1" fill="#F3F4F6">Escalator</text>
+
+  <text x="36" y="216" class="sans" font-size="16" font-weight="500" fill="#9CA3AF">Turn routine prompts into field-leading,</text>
+  <text x="36" y="238" class="sans" font-size="16" font-weight="500" fill="#9CA3AF">externally verified execution briefs — zero roleplay.</text>
+
+  <rect x="36" y="266" width="504" height="62" rx="4" fill="none" stroke="#2D333B" stroke-width="1.25" stroke-dasharray="4 3"/>
+  <text x="52" y="287" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#9CA3AF">BASELINE ASK</text>
+  <text x="52" y="313" class="mono" font-size="15" font-weight="500" fill="#9CA3AF">Fill in the QBR slide template</text>
+  <line x1="48" y1="308" x2="330" y2="308" stroke="#F87171" stroke-width="2.25"/>
+
+  <!-- Right Column: Red-Pen Escalated Spec -->
+  <text x="612" y="82" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#F87171">ESCALATED SPEC</text>
+
+  <!-- Row 01 -->
+  <path d="M612 111 L617 116 L626 105" fill="none" stroke="#F87171" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="114" class="mono" font-size="12" font-weight="700" letter-spacing="1" fill="#F87171">01 ALTITUDE</text>
+  <text x="638" y="136" class="sans" font-size="15" font-weight="600" fill="#F3F4F6">Redesign the early-warning review loop</text>
+  <line x1="612" y1="154" x2="1164" y2="154" stroke="#2D333B" stroke-width="1"/>
+
+  <!-- Row 02 -->
+  <path d="M612 175 L617 180 L626 169" fill="none" stroke="#F87171" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="178" class="mono" font-size="12" font-weight="700" letter-spacing="1" fill="#F87171">02 DEPTH</text>
+  <text x="638" y="200" class="sans" font-size="15" font-weight="600" fill="#F3F4F6">Raw logs + statistical model, not markdown tables</text>
+  <line x1="612" y1="218" x2="1164" y2="218" stroke="#2D333B" stroke-width="1"/>
+
+  <!-- Row 03 -->
+  <path d="M612 239 L617 244 L626 233" fill="none" stroke="#F87171" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="242" class="mono" font-size="12" font-weight="700" letter-spacing="1" fill="#F87171">03 RANGE</text>
+  <text x="638" y="264" class="sans" font-size="15" font-weight="600" fill="#F3F4F6">Extract specialist methods — never persona acting</text>
+  <line x1="612" y1="282" x2="1164" y2="282" stroke="#2D333B" stroke-width="1"/>
+
+  <!-- Row 04 -->
+  <path d="M612 303 L617 308 L626 297" fill="none" stroke="#F87171" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="306" class="mono" font-size="12" font-weight="700" letter-spacing="1" fill="#F87171">04 OUTSIDE JUDGE</text>
+  <text x="638" y="328" class="sans" font-size="15" font-weight="600" fill="#F3F4F6">Runnable holdout check · STOP AT CHECK GATE</text>
+</svg>

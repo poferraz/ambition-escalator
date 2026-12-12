@@ -1,0 +1,12 @@
+# Raw third-party essays stay local only (not redistributed under MIT)
+sources/raw/*.txt
+sources/raw/*.pdf
+sources/raw/*.md
+!sources/raw/README.md
+
+# Local scratch / OS / Python artifacts
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
